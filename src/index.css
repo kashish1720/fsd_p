@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Global helpers */
+:root {
+  color-scheme: light dark;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+/* Body colors are applied via utilities on the <body> to avoid @apply */
+
+
